@@ -1,16 +1,18 @@
 class Solution {
     public int maximumWealth(int[][] a) {
-    int max=a[0][0];
+        int m=0;
         for(int i=0;i<a.length;i++)
         {
-            int sum=0;
+            int s=0;
             for(int j=0;j<a[i].length;j++)
             {
-                sum+=a[i][j];
+                s+=a[i][j];
             }
-            if(max<sum)
-                max=sum;
+            if(m<s)
+            {
+              m=s;
+            }
         }
-        return max;
+       return m; 
     }
 }
