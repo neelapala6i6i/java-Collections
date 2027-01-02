@@ -1,15 +1,13 @@
 class Solution {
     public boolean containsDuplicate(int[] a) {
-        HashMap<Integer,Integer> hm=new HashMap<>();
-        for(int i=0;i<a.length;i++)
+       HashSet<Integer> hs=new HashSet<>();
+       for(int a1:a)
+       {
+        if(!hs.add(a1))
         {
-        hm.put(a[i],hm.getOrDefault(a[i],0)+1);
-
+            return true;
         }
-        if(hm.size()==a.length)
-        {
-            return false;
-        }
-        return true;
+       }
+       return false;
     }
 }
